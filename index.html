@@ -1,0 +1,49 @@
+<html>
+<head>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="input-container">
+
+    <div class="main-container">
+
+      <h2>Metric/Imperial Unit Conversion</h2>
+
+      <div class="btn-container">
+
+        <div class="btn-items">
+
+          <input type="text" id="input-el" onkeypress="return /[0-9]/.test(event.key)" onpaste="return false">
+
+          <button id="convert-btn">Convert</button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="output-container">
+
+    <div class="main-container">
+
+      <div class="conv-boxes">
+        Length (Meter/Feet)
+        <p id="length-p"></p>
+      </div>
+
+      <div class="conv-boxes">
+        Volume (Litres/Gallons)
+        <p id="volume-p"></p>
+      </div>
+
+      <div class="conv-boxes">
+        Mass (Kilograms/Pounds)
+        <p id="mass-p"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
